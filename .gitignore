@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+static/
+/static/
+*/static/
+
+media/
+/media/
+*/media/
+
+migrations/
+/migrations/
+*/migrations/
+
